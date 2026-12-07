@@ -1,0 +1,7 @@
+EXAMPLE analysis instructions — replace this entire file with whatever you want the
+LLM to look for or extract from student code. lib/llmReviewClient.cjs reads this
+file fresh on every call (no server restart needed to pick up edits) and only
+requires the model's response to stay in this JSON shape:
+  {"probability": <0-100>, "findings": [{"snippet": "...", "reason": "..."}]}
+  (or {} if there's nothing to flag)
+Everything below this line is entirely up to you and your classes needs

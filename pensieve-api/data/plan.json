@@ -1,0 +1,4 @@
+{
+  "file1.cpp": ["method1", "method2"],
+  "file2.cpp": ["method1"]
+}
